@@ -1,0 +1,19 @@
+# Ignore system and IDE files
+.vscode/
+.idea/
+*.log
+*.env
+
+# Ignore database and connection folders
+DATABASEFILE/
+connection/
+
+# Ignore static folders (optional)
+images/
+fonts/
+scss/
+js/
+
+# Ignore temporary files
+*.tmp
+*.cache
